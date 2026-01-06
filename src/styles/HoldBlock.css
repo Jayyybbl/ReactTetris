@@ -1,0 +1,12 @@
+.block-size{
+    display: flex;
+    align-items: center;
+    height: 200px;
+    width: 200px;
+    color: aqua;
+    border: 4px;
+    border-style: solid;
+    border-color: black;
+    margin-left: 100px;
+    margin-right: 10px;
+}

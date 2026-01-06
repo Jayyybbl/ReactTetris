@@ -1,0 +1,14 @@
+.container{
+    display: grid;
+    height: 1000px;
+    width: 600px;
+    grid-template-columns: repeat(10, 20px);
+    grid-template-rows: repeat(20, 20px);
+    border: 4px;
+    border-color: black;
+    gap: 1px;
+    background-color: black;
+}
+.cell{
+    background-color: white;
+}

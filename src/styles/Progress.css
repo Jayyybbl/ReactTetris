@@ -1,0 +1,13 @@
+.progress-size{
+    display: flex;
+    align-items: center;
+    height: 400px;
+    width: 200px;
+    color: aqua;
+    border: 4px;
+    border-style: solid;
+    border-color: black;
+    margin-left: auto;
+    margin-top: 358px;
+    margin-right: 10px;
+}
